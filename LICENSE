@@ -1,0 +1,4 @@
+GPL-3.0-or-later
+
+This project is distributed under the GNU General Public License, version 3 or later.
+The implementation follows methods from the RollingLDA and LDAPrototype literature and is intended to remain license-compatible with the GPL-licensed R packages on which the workflow is based.
